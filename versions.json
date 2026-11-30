@@ -17,10 +17,10 @@
     },
     "atlasmdv": {
       "name": "AtlasMDV",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "released": "2026-11-30",
-      "dmg": "https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.3.dmg",
-      "zip": "https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.3.zip"
+      "dmg": "https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.4.dmg",
+      "zip": "https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.4.zip"
     },
     "atlastext": {
       "name": "AtlasText",
