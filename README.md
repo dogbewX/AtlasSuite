@@ -6,7 +6,7 @@ Downloads for the Atlas apps. Each app is signed and notarized by its developer.
 | --- | --- | --- | --- | --- |
 | AtlasImage | Screenshot capture and image editor for macOS: capture an area, window or screen, annotate, paint, layers, save in seven formats. | 1.0.4 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasimage/AtlasImage-1.0.4.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasimage/AtlasImage-1.0.4.zip) |
 | AtlasTerm | Native macOS multi-agent, multi-terminal manager: run many AI coding agents side by side, see which needs you and jump to it in one keystroke. | 1.0.12 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasterm/AtlasTerm-1.0.12.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasterm/AtlasTerm-1.0.12.zip) |
-| AtlasMDV | Markdown viewer for macOS. | 1.0.2 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.2.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.2.zip) |
+| AtlasMDV | Markdown viewer for macOS. | 1.0.3 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.3.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.3.zip) |
 
 ## AtlasImage
 
@@ -30,7 +30,7 @@ A native macOS terminal for running many AI coding agents at once: see which ses
 
 A small native macOS viewer for Markdown files: open a .md file, read it rendered GitHub-style in light or dark mode, and export it as PDF, Word (.docx) or PowerPoint (.pptx). Can be set as the default app for Markdown files in Finder.
 
-- Version 1.0.2, released 2026-11-30
+- Version 1.0.3, released 2026-11-30
 - Requires macOS 14 or later
-- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.2.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.2.zip)
+- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.3.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.3.zip)
 - Install: open the DMG and drag AtlasMDV to Applications.
