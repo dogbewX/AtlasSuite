@@ -10,10 +10,10 @@
     },
     "atlasterm": {
       "name": "AtlasTerm",
-      "version": "1.0.11",
-      "released": "2026-11-25",
-      "dmg": "https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasterm/AtlasTerm-1.0.11.dmg",
-      "zip": "https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasterm/AtlasTerm-1.0.11.zip"
+      "version": "1.0.12",
+      "released": "2026-11-30",
+      "dmg": "https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasterm/AtlasTerm-1.0.12.dmg",
+      "zip": "https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasterm/AtlasTerm-1.0.12.zip"
     },
     "atlasmdv": {
       "name": "AtlasMDV",
