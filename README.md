@@ -4,7 +4,7 @@ Downloads for the Atlas apps. Each app is signed and notarized by its developer.
 
 | App | What it does | Version | Released | Download |
 | --- | --- | --- | --- | --- |
-| AtlasImage | Screenshot capture and image editor for macOS: capture an area, window or screen, annotate, paint, layers, save in seven formats. | 1.0.4 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasimage/AtlasImage-1.0.4.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasimage/AtlasImage-1.0.4.zip) |
+| AtlasImage | Screenshot capture and image editor for macOS: capture an area, window or screen, annotate, paint, layers, save in seven formats. | 1.0.5 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasimage/AtlasImage-1.0.5.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasimage/AtlasImage-1.0.5.zip) |
 | AtlasTerm | Native macOS multi-agent, multi-terminal manager: run many AI coding agents side by side, see which needs you and jump to it in one keystroke. | 1.0.12 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasterm/AtlasTerm-1.0.12.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasterm/AtlasTerm-1.0.12.zip) |
 | AtlasMDV | Markdown viewer for macOS. | 1.0.3 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.3.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.3.zip) |
 
@@ -12,9 +12,9 @@ Downloads for the Atlas apps. Each app is signed and notarized by its developer.
 
 A native macOS menu-bar screenshot tool: capture an area, a window or the full screen, send it where you need it, and annotate, paint and save it in seven formats. Includes editor tools, paint tools, layers, numbered bullets, and editable .screenshot.json sidecars.
 
-- Version 1.0.4, released 2026-11-30
+- Version 1.0.5, released 2026-11-30
 - Requires macOS 14 or later
-- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasimage/AtlasImage-1.0.4.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasimage/AtlasImage-1.0.4.zip)
+- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasimage/AtlasImage-1.0.5.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasimage/AtlasImage-1.0.5.zip)
 - Install: open the DMG and drag AtlasImage to Applications.
 
 ## AtlasTerm
