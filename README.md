@@ -8,6 +8,7 @@ Downloads for the Atlas apps. Each app is signed and notarized by its developer.
 | AtlasTerm | Native macOS multi-agent, multi-terminal manager: run many AI coding agents side by side, see which needs you and jump to it in one keystroke. | 1.0.13 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasterm/AtlasTerm-1.0.13.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasterm/AtlasTerm-1.0.13.zip) |
 | AtlasMDV | Markdown viewer for macOS. | 1.0.4 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.4.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasmdv/AtlasMDV-1.0.4.zip) |
 | AtlasText | A native macOS scratchpad and code-snippet editor that never loses what you type: every tab is saved within a second, restored after any restart or crash, and searchable forever. | 1.0.2 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlastext/AtlasText-1.0.2.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlastext/AtlasText-1.0.2.zip) |
+| AtlasDux | A native macOS app, with a companion atlasdux command-line tool, that finds the disk space developers lose to toolchains, caches, environments and build output. | 0.1.0 | 2026-11-30 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasdux/AtlasDux-0.1.0.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasdux/AtlasDux-0.1.0.zip) |
 
 ## AtlasImage
 
@@ -44,3 +45,12 @@ A native macOS scratchpad and code-snippet editor: every tab is saved within a s
 - Requires macOS 14 or later
 - Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlastext/AtlasText-1.0.2.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlastext/AtlasText-1.0.2.zip)
 - Install: open the DMG and drag AtlasText to Applications.
+
+## AtlasDux
+
+A native macOS disk-cleanup app for developers, with a companion atlasdux command-line tool: it finds the space lost to toolchains, caches, environments and build output, plus everyday space hogs like screenshots and old downloads, explains why each item was picked, and reclaims it safely with a preview, a backup or an explicit skip-backup agreement, and a way to undo. Works offline, with no telemetry.
+
+- Version 0.1.0, released 2026-11-30
+- Requires macOS 14 or later
+- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasdux/AtlasDux-0.1.0.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/downloads/atlasdux/AtlasDux-0.1.0.zip)
+- Install: open the DMG and drag AtlasDux to Applications.
