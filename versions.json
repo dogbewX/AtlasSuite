@@ -42,13 +42,13 @@
                               },
                  "atlasimage-win":  {
                                         "name":  "AtlasImage (Windows)",
-                                        "version":  "1.0.0",
+                                        "version":  "1.0.1",
                                         "released":  "2026-12-03",
-                                        "installer":  "https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.0-setup-x64.exe",
+                                        "installer":  "https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.1-setup-x64.exe",
                                         "requires":  "Windows 10 or Windows 11 (x64)",
                                         "repo":  "dogbewX/atlasImage-win",
                                         "summary":  "Screenshot capture and image editor for Windows: capture an area, window or screen, annotate, paint, layers, save in seven formats.",
-                                        "zip":  "https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.0-win-x64.zip"
+                                        "zip":  "https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.1-win-x64.zip"
                                     }
              }
 }
