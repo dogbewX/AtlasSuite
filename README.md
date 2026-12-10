@@ -5,7 +5,7 @@ Downloads for the Atlas apps. Each app is signed and notarized by its developer.
 | App | What it does | Version | Released | Download |
 | --- | --- | --- | --- | --- |
 | AtlasImage | Screenshot capture and image editor for macOS: capture an area, window or screen, annotate, paint, layers, save in seven formats. | 1.0.10 | 2026-12-10 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasimage/AtlasImage-1.0.10.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasimage/AtlasImage-1.0.10.zip) |
-| AtlasTerm | Native macOS multi-agent, multi-terminal manager: run many AI coding agents side by side, see which needs you and jump to it in one keystroke. | 2.0.3 | 2026-12-10 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.3.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.3.zip) |
+| AtlasTerm | Native macOS multi-agent, multi-terminal manager: run many AI coding agents side by side, see which needs you and jump to it in one keystroke. | 2.0.4 | 2026-12-10 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.4.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.4.zip) |
 | AtlasMDV | Markdown viewer for macOS. | 1.0.6 | 2026-12-10 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.6.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.6.zip) |
 | AtlasText | A native macOS scratchpad and code-snippet editor that never loses what you type: every tab is saved within a second, restored after any restart or crash, and searchable forever. | 1.0.5 | 2026-12-10 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.5.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.5.zip) |
 | AtlasDux | A native macOS app, with a companion atlasdux command-line tool, that finds the disk space developers lose to toolchains, caches, environments and build output. | 0.1.2 | 2026-12-10 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.2.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.2.zip) |
@@ -24,9 +24,9 @@ A native macOS menu-bar screenshot tool: capture an area, a window or the full s
 
 A native macOS terminal for running many AI coding agents at once: see which session needs you, jump to it in one keystroke, and give each one its own git worktree. Plain shells also keep a searchable command log.
 
-- Version 2.0.3, released 2026-12-10
+- Version 2.0.4, released 2026-12-10
 - Requires macOS 14 or later
-- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.3.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.3.zip)
+- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.4.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.4.zip)
 - Install: open the DMG and drag AtlasTerm to Applications.
 
 ## AtlasMDV
