@@ -24,10 +24,10 @@
     },
     "atlastext": {
       "name": "AtlasText",
-      "version": "1.0.4",
-      "released": "2026-12-08",
-      "dmg": "https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.4.dmg",
-      "zip": "https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.4.zip"
+      "version": "1.0.5",
+      "released": "2026-12-10",
+      "dmg": "https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.5.dmg",
+      "zip": "https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.5.zip"
     },
     "atlasdux": {
       "name": "AtlasDux",
