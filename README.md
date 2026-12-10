@@ -8,7 +8,7 @@ Downloads for the Atlas apps. Each app is signed and notarized by its developer.
 | AtlasTerm | Native macOS multi-agent, multi-terminal manager: run many AI coding agents side by side, see which needs you and jump to it in one keystroke. | 2.0.3 | 2026-12-10 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.3.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.3.zip) |
 | AtlasMDV | Markdown viewer for macOS. | 1.0.6 | 2026-12-10 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.6.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.6.zip) |
 | AtlasText | A native macOS scratchpad and code-snippet editor that never loses what you type: every tab is saved within a second, restored after any restart or crash, and searchable forever. | 1.0.5 | 2026-12-10 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.5.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.5.zip) |
-| AtlasDux | A native macOS app, with a companion atlasdux command-line tool, that finds the disk space developers lose to toolchains, caches, environments and build output. | 0.1.1 | 2026-12-03 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.1.dmg) Ãƒâ€šÃ‚Â· [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.1.zip) |
+| AtlasDux | A native macOS app, with a companion atlasdux command-line tool, that finds the disk space developers lose to toolchains, caches, environments and build output. | 0.1.1 | 2026-12-03 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.1.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.1.zip) |
 | AtlasImage (Windows) | Screenshot capture and image editor for Windows: capture an area, window or screen, annotate, paint, layers, save in seven formats. | 1.0.2 | 2026-12-03 | [Installer (.exe)](https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.2-setup-x64.exe) Â· [Portable (.zip)](https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.2-win-x64.zip) |
 
 ## AtlasImage
@@ -53,7 +53,7 @@ A native macOS disk-cleanup app for developers, with a companion atlasdux comman
 
 - Version 0.1.1, released 2026-12-03
 - Requires macOS 14 or later
-- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.1.dmg) Ãƒâ€šÃ‚Â· [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.1.zip)
+- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.1.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.1.zip)
 - Install: open the DMG and drag AtlasDux to Applications.
 
 ## AtlasImage (Windows)
