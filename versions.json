@@ -3,10 +3,10 @@
   "apps": {
     "atlasimage": {
       "name": "AtlasImage",
-      "version": "1.0.10",
-      "released": "2026-12-10",
-      "dmg": "https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasimage/AtlasImage-1.0.10.dmg",
-      "zip": "https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasimage/AtlasImage-1.0.10.zip"
+      "version": "1.0.11",
+      "released": "2026-12-13",
+      "dmg": "https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasimage/AtlasImage-1.0.11.dmg",
+      "zip": "https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasimage/AtlasImage-1.0.11.zip"
     },
     "atlasterm": {
       "name": "AtlasTerm",
