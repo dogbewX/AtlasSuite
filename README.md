@@ -6,7 +6,7 @@ Downloads for the Atlas apps. Each app is signed and notarized by its developer.
 | --- | --- | --- | --- | --- |
 | AtlasImage | Screenshot capture and image editor for macOS: capture an area, window or screen, annotate, paint, layers, save in seven formats. | 1.0.12 | 2026-12-14 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasimage/AtlasImage-1.0.12.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasimage/AtlasImage-1.0.12.zip) |
 | AtlasTerm | Native macOS multi-agent, multi-terminal manager: run many AI coding agents side by side, see which needs you and jump to it in one keystroke. | 2.0.5 | 2026-12-13 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.5.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasterm/AtlasTerm-2.0.5.zip) |
-| AtlasMDV | Markdown viewer for macOS. | 1.0.7 | 2026-12-13 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.7.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.7.zip) |
+| AtlasMDV | Markdown viewer for macOS. | 1.0.8 | 2026-12-14 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.8.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.8.zip) |
 | AtlasText | A native macOS scratchpad and code-snippet editor that never loses what you type: every tab is saved within a second, restored after any restart or crash, and searchable forever. | 1.0.6 | 2026-12-13 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.6.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.6.zip) |
 | AtlasDux | A native macOS app, with a companion atlasdux command-line tool, that finds the disk space developers lose to toolchains, caches, environments and build output. | 0.1.7 | 2026-12-13 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.7.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.7.zip) |
 | AtlasImage (Windows) | Screenshot capture and image editor for Windows: capture an area, window or screen, annotate, paint, layers, save in seven formats. | 1.0.2 | 2026-12-03 | [Installer (.exe)](https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.2-setup-x64.exe) Â· [Portable (.zip)](https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.2-win-x64.zip) |
@@ -33,9 +33,9 @@ A native macOS terminal for running many AI coding agents at once: see which ses
 
 A small native macOS viewer for Markdown files: open a .md file, read it rendered GitHub-style in light or dark mode, and export it as PDF, Word (.docx) or PowerPoint (.pptx). Can be set as the default app for Markdown files in Finder.
 
-- Version 1.0.7, released 2026-12-13
+- Version 1.0.8, released 2026-12-14
 - Requires macOS 14 or later
-- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.7.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.7.zip)
+- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.8.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.8.zip)
 - Install: open the DMG and drag AtlasMDV to Applications.
 
 ## AtlasText
