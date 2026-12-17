@@ -9,7 +9,7 @@ Downloads for the Atlas apps. Each app is signed and notarized by its developer.
 | AtlasMDV | Markdown viewer for macOS. | 1.0.8 | 2026-12-14 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.8.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasmdv/AtlasMDV-1.0.8.zip) |
 | AtlasText | A native macOS scratchpad and code-snippet editor that never loses what you type: every tab is saved within a second, restored after any restart or crash, and searchable forever. | 1.0.7 | 2026-12-14 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.7.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.7.zip) |
 | AtlasDux | A native macOS app, with a companion atlasdux command-line tool, that finds the disk space developers lose to toolchains, caches, environments and build output. | 0.1.8 | 2026-12-14 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.8.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.8.zip) |
-| AtlasImage (Windows) | Screenshot capture and image editor for Windows: capture an area, window or screen, annotate, paint, layers, save in seven formats. | 1.0.2 | 2026-12-03 | [Installer (.exe)](https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.2-setup-x64.exe) Â· [Portable (.zip)](https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.2-win-x64.zip) |
+| AtlasImage (Windows) | Screenshot capture and image editor for Windows: capture an area, window or screen, annotate, paint, layers, save in seven formats. | 1.1.0 | 2026-12-17 | [Installer (.exe)](https://github.com/dogbewX/AtlasSuite/raw/main/releases/windows/atlasimage/AtlasImage-1.1.0-setup-x64.exe) · [Portable (.zip)](https://github.com/dogbewX/AtlasSuite/raw/main/releases/windows/atlasimage/AtlasImage-1.1.0-win-x64.zip) |
 
 ## AtlasImage
 
@@ -60,7 +60,7 @@ A native macOS disk-cleanup app for developers, with a companion atlasdux comman
 
 A fast, lightweight native Windows system-tray screenshot and annotation tool styled with AtlasKit: capture an area, window, screen, or all displays with user-defined hotkeys, annotate with 20 tools (shapes, arrows, text, bullets, blur, pixelate, brushes, flood fill, layers), and save in seven formats with Mac-compatible .screenshot.json sidecars.
 
-- Version 1.0.2, released 2026-12-03
+- Version 1.1.0, released 2026-12-17
 - Requires Windows 10 or Windows 11 (x64)
-- Download: [Installer (.exe)](https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.2-setup-x64.exe) Â· [Portable (.zip)](https://github.com/dogbewX/AtlasSuite/raw/main/release/win/AtlasImage-1.0.2-win-x64.zip)
-- Install: run the installer (.exe) â€” no administrator privileges required â€” or extract the portable .zip.
+- Download: [Installer (.exe)](https://github.com/dogbewX/AtlasSuite/raw/main/releases/windows/atlasimage/AtlasImage-1.1.0-setup-x64.exe) · [Portable (.zip)](https://github.com/dogbewX/AtlasSuite/raw/main/releases/windows/atlasimage/AtlasImage-1.1.0-win-x64.zip)
+- Install: run the installer (.exe) — no administrator privileges required — or extract the portable .zip.
