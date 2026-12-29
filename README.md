@@ -10,6 +10,7 @@ Downloads for the Atlas apps. Each app is signed and notarized by its developer.
 | AtlasText | A native macOS scratchpad and code-snippet editor that never loses what you type: every tab is saved within a second, restored after any restart or crash, and searchable forever. | 1.0.9 | 2026-12-28 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.9.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlastext/AtlasText-1.0.9.zip) |
 | AtlasDux | A native macOS app, with a companion atlasdux command-line tool, that finds the disk space developers lose to toolchains, caches, environments and build output. | 0.1.11 | 2026-12-19 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.11.dmg) · [zip](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasdux/AtlasDux-0.1.11.zip) |
 | AtlasImage (Windows) | Screenshot capture and image editor for Windows: capture an area, window or screen, annotate, paint, layers, save in seven formats. | 1.1.0 | 2026-12-17 | [Installer (.exe)](https://github.com/dogbewX/AtlasSuite/raw/main/releases/windows/atlasimage/AtlasImage-1.1.0-setup-x64.exe) · [Portable (.zip)](https://github.com/dogbewX/AtlasSuite/raw/main/releases/windows/atlasimage/AtlasImage-1.1.0-win-x64.zip) |
+| AtlasFactory | A software factory for macOS: describe a change, and your own AI coding tools write, build, review and merge it. Early version. | 1.0.0 | 2026-12-29 | [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasfactory/AtlasFactory-1.0.0.dmg) |
 
 ## AtlasImage
 
@@ -64,3 +65,25 @@ A fast, lightweight native Windows system-tray screenshot and annotation tool st
 - Requires Windows 10 or Windows 11 (x64)
 - Download: [Installer (.exe)](https://github.com/dogbewX/AtlasSuite/raw/main/releases/windows/atlasimage/AtlasImage-1.1.0-setup-x64.exe) · [Portable (.zip)](https://github.com/dogbewX/AtlasSuite/raw/main/releases/windows/atlasimage/AtlasImage-1.1.0-win-x64.zip)
 - Install: run the installer (.exe) — no administrator privileges required — or extract the portable .zip.
+
+## AtlasFactory
+
+<img src="releases/mac/atlasfactory/icon.png" width="96" alt="AtlasFactory icon">
+
+A software factory that runs on your Mac: describe a change, and your own AI coding tools plan it, build it, review it and merge it into your project while you follow along in a native app.
+
+- Version 1.0.0, released 2026-12-29
+- Requires a Mac with Apple silicon, macOS 14 or later. Setup also needs git and Node.js 22.13 or later, and tells you how to get them.
+- You need your own AI tools and accounts: Claude Code, Codex, Copilot or Antigravity.
+- Download: [DMG](https://github.com/dogbewX/AtlasSuite/raw/main/releases/mac/atlasfactory/AtlasFactory-1.0.0.dmg)
+- Install: open the DMG, drag AtlasFactory to Applications, then open Set Up AtlasFactory.
+
+**Before you install:** AI agents run commands on your Mac without asking each time, use your AI accounts and allowances, and can change and push code in the projects you add.
+
+**This is an early version. Known limits:**
+
+- It has not been tested widely yet. Try it on a small project first.
+- Some places still say aiFactory, including the main window title and the folder it installs into.
+- The Doctor chat does not work with Claude.
+- It cannot update an installed copy yet.
+- Only one factory can run on a Mac. Setup stops if it finds another.
